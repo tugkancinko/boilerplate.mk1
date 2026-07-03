@@ -13,6 +13,7 @@ web/.env
 web/.env.local
 web/.env.*.local
 npm-debug.log*
+*.tsbuildinfo
 
 # IDE
 .idea/
